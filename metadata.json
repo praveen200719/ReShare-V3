@@ -1,0 +1,6 @@
+{
+  "name": "ReShare",
+  "description": "A neighbourhood platform for renting rarely used tools, projectors, cameras, and home equipment from nearby owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
